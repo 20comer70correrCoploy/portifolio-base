@@ -6,9 +6,9 @@ const portfolio = {
         "corTexto": "#f8fafc"
     },
     "perfil": {
-        "nome": "Seu Nome Aqui",
+        "nome": "Logan Gabriel",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
+        "resumo": "Gosto de resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
         "foto": "./assets/avatar-placeholder.png",
         "links": [
             {
