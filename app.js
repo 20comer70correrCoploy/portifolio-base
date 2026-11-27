@@ -9,15 +9,15 @@ const portfolio = {
         "nome": "Logan Gabriel",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": "Gosto de resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "foto": "./assets/images.jpg",
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
+                "url": "https://github.com/"
             },
             {
                 "rotulo": "LinkedIn",
-                "url": "https://linkedin.com"
+                "url": "https://www.linkedin.com/in/logan-bittencourt-4abb1327b/"
             }
         ]
     },
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Futuro BEPI."
         },
         {
             "id": "habilidades",
